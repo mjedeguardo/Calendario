@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#a41339">
+  <title>Calendario de Adviento · Diciembre 2026</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="intro">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> Diciembre 2026</p>
+        <h1>Calendario<br><em>de Adviento</em></h1>
+        <p>Elige un día para descubrir su promoción.</p>
+        <div class="hero-actions">
+          <a class="jump" href="#calendario">Ver calendario <span aria-hidden="true">↓</span></a>
+          <div class="music" aria-label="Música navideña" role="group" hidden>
+            <button type="button" id="music-toggle" aria-label="Reproducir música navideña">♫ Música</button>
+            <label for="music-volume">Volumen</label>
+            <input id="music-volume" type="range" min="0" max="100" value="35">
+            <span id="music-status" role="status"></span>
+          </div>
+        </div>
+      </div>
+      <div class="illustration" aria-hidden="true">
+        <span class="spark s1">✦</span><span class="spark s2">✧</span>
+        <span class="spark s3">✦</span><span class="spark s4">✶</span>
+        <span class="spark s5">✧</span><span class="spark s6">✦</span>
+        <span class="hanger first"><i></i></span>
+        <span class="hanger second"><i></i></span>
+        <span class="hanger third"><i></i></span>
+      </div>
+    </header>
+    <section class="calendar" id="calendario" aria-labelledby="calendar-title">
+      <div class="calendar-heading">
+        <h2 id="calendar-title">Diciembre</h2><span>01–24 / 2026</span>
+      </div>
+      <div class="days" id="dias"></div>
+      <noscript>Activa JavaScript para consultar las promociones.</noscript>
+    </section>
+    <footer><span aria-hidden="true">✦</span> Calendario de Adviento 2026</footer>
+  </main>
+  <dialog id="detalle" aria-labelledby="promo">
+    <article class="detail">
+      <form method="dialog"><button class="close" aria-label="Cerrar" autofocus>×</button></form>
+      <p id="fecha" class="eyebrow"></p>
+      <h2 id="promo"></h2>
+      <dl id="campos"></dl>
+      <p id="nota" hidden>Esta fila contiene texto cortado en la captura original.</p>
+    </article>
+  </dialog>
+</body>
+</html>
